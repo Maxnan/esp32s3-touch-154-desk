@@ -1,0 +1,26 @@
+# Device-specific secrets
+firmware/codex-mini/LocalConfig.h
+server/codex-mini-demo/device-token.txt
+.env
+.env.*
+!.env.example
+
+# Generated state
+build/
+backup/
+server/runtime/
+server/codex-mini-demo/quota-cache.json
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+*.bak
+*.zip
+
+# Arduino / IDE local files
+*.elf
+*.map
+*.bin
+*.hex
+.vscode/
+.idea/
